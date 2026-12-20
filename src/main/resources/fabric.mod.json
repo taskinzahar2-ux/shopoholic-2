@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shopaholic",
+  "version": "${version}",
+  "name": "Shopaholic",
+  "description": "Mystery boxes, casino, betting and a very rare chance to win a home.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [ "com.shopaholic.ShopaholicMod" ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
